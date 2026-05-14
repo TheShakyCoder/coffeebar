@@ -2,7 +2,8 @@
   "permissions": {
     "allow": [
       "Bash(ddev artisan:*)",
-      "Bash(curl:*)"
+      "Bash(curl:*)",
+      "Bash(ddev exec *)"
     ]
   }
 }
