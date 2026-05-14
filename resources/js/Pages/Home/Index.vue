@@ -6,7 +6,6 @@ import About from '@/Pages/Home/Partials/About.vue';
 import Services from '@/Pages/Home/Partials/Services.vue';
 import Events from '@/Pages/Home/Partials/Events.vue';
 import News from '@/Pages/Home/Partials/News.vue';
-import Volunteer from '@/Pages/Home/Partials/Volunteer.vue';
 import Contact from '@/Pages/Home/Partials/Contact.vue';
 import InstagramFeed from '@/Components/InstagramFeed.vue';
 import Header from '@/Layouts/Partials/Header.vue';
@@ -27,7 +26,7 @@ const navLinks = page.props.site.nav_links;
 
     <Head :title="site.fullname" />
 
-    <div class="font-sans antialiased text-warm-800 bg-white">
+    <div class="font-sans antialiased text-coffee-mid bg-coffee-ivory">
 
         <Header :navLinks="navLinks" :canLogin="canLogin" :canRegister="canRegister" />
 
@@ -51,9 +50,6 @@ const navLinks = page.props.site.nav_links;
 
         <!-- INSTAGRAM FEED -->
         <InstagramFeed />
-
-        <!-- WEDDINGS & EVENTS CTA -->
-        <Volunteer />
 
         <!-- CONTACT -->
         <Contact :site="site" />

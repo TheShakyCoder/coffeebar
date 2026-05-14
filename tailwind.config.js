@@ -17,6 +17,15 @@ export default {
                 sans:    ['Lato', 'Inter', ...defaultTheme.fontFamily.sans],
                 display: ['Playfair Display', 'Poppins', ...defaultTheme.fontFamily.serif],
                 serif:   ['Playfair Display', ...defaultTheme.fontFamily.serif],
+                hand:    ['Caveat', 'Playfair Display', 'cursive'],
+            },
+            borderRadius: {
+                '4xl': '2rem',
+                '5xl': '2.75rem',
+            },
+            boxShadow: {
+                warm:      '0 24px 60px -18px rgba(28, 10, 0, 0.35)',
+                'warm-sm': '0 14px 34px -14px rgba(28, 10, 0, 0.28)',
             },
             colors: {
                 // ── Coffee bar palette ──────────────────────────────────
@@ -96,6 +105,16 @@ export default {
                     '0%, 100%': { opacity: '0.3', transform: 'translateY(0)' },
                     '50%':      { opacity: '1',   transform: 'translateY(8px)' },
                 },
+                bob: {
+                    '0%, 100%': { transform: 'translateY(0)' },
+                    '50%':      { transform: 'translateY(-7px)' },
+                },
+                heartbeat: {
+                    '0%, 100%': { transform: 'scale(1)' },
+                    '15%':      { transform: 'scale(1.18)' },
+                    '30%':      { transform: 'scale(1)' },
+                    '45%':      { transform: 'scale(1.1)' },
+                },
             },
             animation: {
                 float:          'float 4s ease-in-out infinite',
@@ -104,6 +123,8 @@ export default {
                 wiggle:         'wiggle 2s ease-in-out infinite',
                 'scale-pulse':  'scale-pulse 3s ease-in-out infinite',
                 'scroll-down':  'scroll-down 2s ease-in-out infinite',
+                bob:            'bob 3.5s ease-in-out infinite',
+                heartbeat:      'heartbeat 2.6s ease-in-out infinite',
             },
         },
     },

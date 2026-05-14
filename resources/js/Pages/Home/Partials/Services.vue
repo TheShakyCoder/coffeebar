@@ -1,4 +1,6 @@
 <script setup>
+import HeartDivider from '@/Components/HeartDivider.vue';
+
 const menuItems = [
     {
         icon: '☕',
@@ -40,29 +42,30 @@ const menuItems = [
 </script>
 
 <template>
-    <section id="menu" class="bg-coffee-espresso py-24">
+    <section id="menu" class="bg-coffee-cream py-24">
         <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
             <!-- Section header -->
-            <div class="text-center mb-16">
-                <p class="text-coffee-gold text-xs font-bold uppercase tracking-[0.22em] mb-4">What We Serve</p>
-                <h2 class="font-display text-coffee-cream font-extrabold"
-                    style="font-size: clamp(2rem, 4vw, 3.2rem);">
+            <div class="text-center mb-14">
+                <p class="font-hand text-coffee-caramel text-3xl mb-1">what we serve</p>
+                <h2 class="font-display text-coffee-espresso font-extrabold"
+                    style="font-size: clamp(2rem, 4vw, 3rem);">
                     Good food, great coffee.
                 </h2>
-                <p class="font-display italic text-coffee-gold mt-3 text-lg">Made fresh. Served with care.</p>
+                <HeartDivider align="center" class="mt-5 mb-4" />
+                <p class="font-hand text-coffee-mid text-2xl">made fresh, served with care</p>
             </div>
 
-            <!-- Menu grid -->
-            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-coffee-caramel/10 border border-coffee-caramel/10">
+            <!-- Menu grid — soft cards with breathing room -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 <div
                     v-for="item in menuItems" :key="item.title"
-                    class="group bg-coffee-dark hover:bg-coffee-mid p-10 text-center flex flex-col items-center transition-colors duration-300 border border-coffee-caramel/10"
+                    class="group bg-coffee-ivory rounded-3xl p-8 text-center flex flex-col items-center shadow-warm-sm hover:shadow-warm hover:-translate-y-1 transition-all duration-300"
                 >
-                    <span class="text-4xl mb-5 block" aria-hidden="true">{{ item.icon }}</span>
-                    <h3 class="font-display text-coffee-cream font-bold text-lg mb-3" v-html="item.title"></h3>
-                    <p class="text-coffee-cream/55 text-sm leading-relaxed mb-5">{{ item.desc }}</p>
-                    <span class="mt-auto text-[10px] font-bold uppercase tracking-widest text-coffee-gold border border-coffee-caramel/40 px-3 py-1 group-hover:border-coffee-gold transition-colors">
+                    <span class="grid place-items-center h-16 w-16 rounded-full bg-coffee-caramel/12 text-3xl mb-5 group-hover:bg-coffee-caramel/20 group-hover:scale-105 transition-all" aria-hidden="true">{{ item.icon }}</span>
+                    <h3 class="font-display text-coffee-espresso font-bold text-xl mb-3" v-html="item.title"></h3>
+                    <p class="text-coffee-mid text-sm leading-relaxed mb-5">{{ item.desc }}</p>
+                    <span class="mt-auto text-xs font-bold text-coffee-caramel bg-coffee-caramel/10 rounded-full px-4 py-1.5 group-hover:bg-coffee-caramel group-hover:text-coffee-ivory transition-colors">
                         {{ item.tag }}
                     </span>
                 </div>

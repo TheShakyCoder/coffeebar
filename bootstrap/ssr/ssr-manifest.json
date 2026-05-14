@@ -19,6 +19,9 @@
   "resources/js/Components/DropdownLink.vue": [
     "/build/assets/Index-CpYWkw8N.js"
   ],
+  "resources/js/Components/HeartDivider.vue": [
+    "/build/assets/HeartDivider-BidUuWGW.js"
+  ],
   "resources/js/Components/InputError.vue": [
     "/build/assets/InputError-CNCRBhqx.js"
   ],
@@ -26,7 +29,7 @@
     "/build/assets/TextInput-psIAmLjI.js"
   ],
   "resources/js/Components/InstagramFeed.vue": [
-    "/build/assets/Index-Csy5hNlu.js"
+    "/build/assets/Index-CdQssGoe.js"
   ],
   "resources/js/Components/MarkdownEditor.vue": [
     "/build/assets/MediaPicker-DqiXYKR0.js",
@@ -65,10 +68,10 @@
     "/build/assets/GuestLayout-BYbEWX3L.js"
   ],
   "resources/js/Layouts/Partials/Footer.vue": [
-    "/build/assets/Footer-BGKIJPJS.js"
+    "/build/assets/Footer-DrWtd7SS.js"
   ],
   "resources/js/Layouts/Partials/Header.vue": [
-    "/build/assets/Footer-BGKIJPJS.js"
+    "/build/assets/Footer-DrWtd7SS.js"
   ],
   "resources/js/Pages/Admin/Dashboard.vue": [
     "/build/assets/Dashboard-0OoHAnt0.js"
@@ -116,40 +119,37 @@
     "/build/assets/VerifyEmail-Cussh9O7.js"
   ],
   "resources/js/Pages/Calendar/Index.vue": [
-    "/build/assets/Index-BhypLbp3.js"
+    "/build/assets/Index-Dur5AdwR.js"
   ],
   "resources/js/Pages/Competition/Index.vue": [
-    "/build/assets/Index-GcAatiT1.js"
+    "/build/assets/Index-dIc_j9KK.js"
   ],
   "resources/js/Pages/Competition/Show.vue": [
-    "/build/assets/Show-CJqD3pfI.js"
+    "/build/assets/Show-D9C-TqO3.js"
   ],
   "resources/js/Pages/Home/Index.vue": [
-    "/build/assets/Index-Csy5hNlu.js"
+    "/build/assets/Index-CdQssGoe.js"
   ],
   "resources/js/Pages/Home/Partials/About.vue": [
-    "/build/assets/About-Bivxa3Mz.js"
+    "/build/assets/About-C5xOKGd1.js"
   ],
   "resources/js/Pages/Home/Partials/Contact.vue": [
-    "/build/assets/Contact-BmsHoFsW.js"
+    "/build/assets/Contact-DpvPuReD.js"
   ],
   "resources/js/Pages/Home/Partials/Events.vue": [
-    "/build/assets/Events-B1fwvD_B.js"
+    "/build/assets/Events-DwcM8aMM.js"
   ],
   "resources/js/Pages/Home/Partials/Hero.vue": [
-    "/build/assets/Hero-BphQp_Mf.js"
+    "/build/assets/Hero-DLwUydp_.js"
   ],
   "resources/js/Pages/Home/Partials/News.vue": [
-    "/build/assets/News-CB_hNH4D.js"
+    "/build/assets/News-DGS_bGs4.js"
   ],
   "resources/js/Pages/Home/Partials/Services.vue": [
-    "/build/assets/Services-BQawzYII.js"
+    "/build/assets/Services-DTeNzmrz.js"
   ],
   "resources/js/Pages/Home/Partials/Stats.vue": [
-    "/build/assets/Stats-CHyDGBt9.js"
-  ],
-  "resources/js/Pages/Home/Partials/Volunteer.vue": [
-    "/build/assets/Volunteer-C-Q4WiYx.js"
+    "/build/assets/Stats-22HRVJ9M.js"
   ],
   "resources/js/Pages/Internal/Activities/Create.vue": [
     "/build/assets/Create-DiciEohC.js"
@@ -224,13 +224,13 @@
     "/build/assets/Index-CD_V8_KE.js"
   ],
   "resources/js/Pages/Page/Show.vue": [
-    "/build/assets/Show-Ca_G2Hum.js"
+    "/build/assets/Show-BTI6BmNh.js"
   ],
   "resources/js/Pages/Post/Index.vue": [
-    "/build/assets/Index-BGj-Oqpg.js"
+    "/build/assets/Index-BkRSm26b.js"
   ],
   "resources/js/Pages/Post/Show.vue": [
-    "/build/assets/Show--Sd8XPPC.js"
+    "/build/assets/Show-CHODD9vp.js"
   ],
   "resources/js/Pages/Profile/Edit.vue": [
     "/build/assets/Edit-CmqFUoVo.js"

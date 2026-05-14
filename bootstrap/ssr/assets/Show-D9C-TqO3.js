@@ -1,4 +1,4 @@
-import { n as _sfc_main$1, t as _sfc_main$2 } from "./Footer-BGKIJPJS.js";
+import { n as _sfc_main$1, t as _sfc_main$2 } from "./Footer-DrWtd7SS.js";
 import { Head, useForm, usePage } from "@inertiajs/vue3";
 import { ssrIncludeBooleanAttr, ssrInterpolate, ssrRenderAttr, ssrRenderClass, ssrRenderComponent, ssrRenderList, ssrRenderStyle } from "vue/server-renderer";
 import { ref, unref, useSSRContext } from "vue";
