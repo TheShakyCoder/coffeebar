@@ -9,9 +9,9 @@ return [
     'opening_times' => "Monday - Saturday: 11:00am - 5:00pm<br>Sunday: Closed",
 
     'social' => [
-        'instagram' => 'https://www.instagram.com/lolipops.penwortham/',
-        'facebook' => 'https://www.facebook.com/Lolipopslancashireltd',
-        'tiktok' => 'https://www.tiktok.com/@lolipops_lancashire',
+        'instagram' => '#',
+        'facebook' => '#',
+        'tiktok' => '#',
     ],
 
     'nav_links' => [

@@ -1,5 +1,6 @@
 <script setup>
 import { usePage } from '@inertiajs/vue3';
+import DemoDisclaimer from '@/Components/DemoDisclaimer.vue';
 
 defineProps({
     navLinks: { type: Array },
@@ -19,12 +20,12 @@ const page = usePage();
                         <span class="relative inline-flex h-16 w-16 rounded-full ring-2 ring-coffee-caramel/40 overflow-hidden shadow-warm-sm">
                             <img
                                 src="/media/logo.png"
-                                alt="Bonbons Coffee Bar"
+                                alt="Acme Coffee Bar"
                                 class="h-full w-full object-cover scale-110"
                             />
                         </span>
                         <div class="leading-tight">
-                            <p class="font-display italic text-coffee-cream text-2xl font-extrabold">Bonbons</p>
+                            <p class="font-display italic text-coffee-cream text-2xl font-extrabold">Acme</p>
                             <p class="font-hand text-coffee-gold text-lg leading-none mt-0.5">coffee bar · Penwortham</p>
                         </div>
                     </div>
@@ -87,7 +88,7 @@ const page = usePage();
 
             <div class="pt-8 border-t border-coffee-caramel/15 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-coffee-cream/35">
                 <p class="flex items-center gap-1.5">
-                    &copy; Bonbons Coffee Bar {{ new Date().getFullYear() }}. Made with
+                    &copy; Acme Coffee Bar {{ new Date().getFullYear() }}. Made with
                     <svg class="w-3.5 h-3.5 text-coffee-caramel inline animate-heartbeat" viewBox="0 0 24 24" fill="currentColor" aria-label="love">
                         <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
                     </svg>
@@ -99,5 +100,7 @@ const page = usePage();
                 </div>
             </div>
         </div>
+
+        <DemoDisclaimer />
     </footer>
 </template>

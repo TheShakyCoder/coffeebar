@@ -3,7 +3,8 @@
     "allow": [
       "Bash(ddev artisan:*)",
       "Bash(curl:*)",
-      "Bash(ddev exec *)"
+      "Bash(ddev exec *)",
+      "Bash(awk -F: '{print $1}')"
     ]
   }
 }

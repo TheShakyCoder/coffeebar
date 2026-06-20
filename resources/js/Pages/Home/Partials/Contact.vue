@@ -36,10 +36,10 @@ defineProps({
                             <div>
                                 <p class="font-hand text-coffee-caramel text-xl leading-none mb-1">where</p>
                                 <a
-                                    href="https://maps.google.com/?q=44+Liverpool+Rd,+Penwortham,+Preston+PR1+0DQ"
+                                    href="https://maps.google.com/?q=Penwortham,+Preston+PR1+0DQ"
                                     target="_blank" rel="noopener"
                                     class="text-coffee-espresso font-semibold hover:text-coffee-caramel transition-colors text-sm"
-                                    v-html="site.address || '44 Liverpool Rd, Penwortham, Preston PR1 0DQ'"
+                                    v-html="site.address || 'Penwortham, Preston PR1 0DQ'"
                                 ></a>
                             </div>
                         </div>

@@ -33,12 +33,12 @@ onUnmounted(() => document.removeEventListener('click', handleClickOutside));
                         <span class="relative inline-flex h-12 w-12 rounded-full ring-2 ring-coffee-caramel/30 group-hover:ring-coffee-gold transition-all overflow-hidden shadow-warm-sm">
                             <img
                                 src="/media/logo.png"
-                                alt="Bonbons Coffee Bar"
+                                alt="Acme Coffee Bar"
                                 class="h-full w-full object-cover scale-110"
                             />
                         </span>
                         <span class="hidden sm:flex flex-col leading-none">
-                            <span class="font-display italic text-coffee-espresso text-lg font-extrabold tracking-tight">Bonbons</span>
+                            <span class="font-display italic text-coffee-espresso text-lg font-extrabold tracking-tight">Acme</span>
                             <span class="font-hand text-coffee-caramel text-base leading-none mt-0.5">coffee bar · Penwortham</span>
                         </span>
                     </a>

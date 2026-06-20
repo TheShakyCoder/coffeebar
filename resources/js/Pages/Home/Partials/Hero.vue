@@ -11,8 +11,8 @@ defineProps({
 
         <!-- Cosy garden-sign photograph -->
         <img
-            src="/media/banner.jpg"
-            alt="The Bonbons Coffee Bar garden sign, lit with fairy lights"
+            src="/media/banner.png"
+            alt="The Acme Coffee Bar garden sign, lit with fairy lights"
             class="absolute inset-0 h-full w-full object-cover"
         />
         <!-- Warm wash so the photo stays readable but keeps its glow -->
@@ -26,7 +26,7 @@ defineProps({
                 <span class="inline-flex h-32 w-32 sm:h-40 sm:w-40 rounded-full ring-[6px] ring-coffee-cream/90 overflow-hidden shadow-warm">
                     <img
                         src="/media/logo.png"
-                        alt="Bonbons Coffee Bar"
+                        alt="Acme Coffee Bar"
                         class="h-full w-full object-cover scale-110"
                     />
                 </span>
