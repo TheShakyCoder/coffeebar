@@ -67,8 +67,12 @@ COPY . .
 COPY --from=build-assets /app/public/build /var/www/html/public/build
 COPY --from=build-assets /app/bootstrap/ssr /var/www/html/bootstrap/ssr
 
-# Install PHP production deps
-RUN composer install --prefer-dist --optimize-autoloader --no-dev --no-interaction
+# Install PHP production deps. `--no-scripts` skips Laravel's
+# `package:discover` post-autoload hook, which boots the framework and
+# would fail here because Coolify only injects real runtime env vars
+# (APP_URL, DB_*, etc.) at container start. We run package:discover
+# from the entrypoint instead, alongside the other cache rebuilds.
+RUN composer install --prefer-dist --optimize-autoloader --no-dev --no-interaction --no-scripts
 
 # Ensure directories exist and are writable
 RUN mkdir -p storage/framework/{sessions,views,cache} storage/logs bootstrap/cache \

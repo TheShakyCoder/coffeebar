@@ -3,6 +3,9 @@ set -euo pipefail
 
 cd /var/www/html
 
+echo "==> [startup] Discovering packages"
+php artisan package:discover --ansi
+
 echo "==> [startup] Running migrations"
 php artisan migrate --force --no-interaction
 
