@@ -1,5 +1,6 @@
 <script setup>
 import { usePage } from '@inertiajs/vue3';
+import CookieConsent from '@/Components/CookieConsent.vue';
 import DemoDisclaimer from '@/Components/DemoDisclaimer.vue';
 
 defineProps({
@@ -102,5 +103,6 @@ const page = usePage();
         </div>
 
         <DemoDisclaimer />
+        <CookieConsent />
     </footer>
 </template>
